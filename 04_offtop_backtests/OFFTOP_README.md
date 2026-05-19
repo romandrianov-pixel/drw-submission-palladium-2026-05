@@ -19,6 +19,9 @@ The 4-leg portfolio Sharpe in `walk_forward_4leg_oos_returns.csv` is computed on
 
 ## Primary finding — LME warrant cancellation signal
 
+![LME warrant signal multi-metal Sharpe](./charts/offtop_lme_warrant_by_metal_en.png)
+
+
 Methodology:
 - Signal: percentage of cancelled warrants (relative to total LME stock) crossing a threshold, or 30-day Z-score crossing a threshold
 - Forward horizon: 20 trading days
@@ -47,7 +50,11 @@ Mechanical interpretation: deep contango should pay storage holders to retain in
 
 ## 4-leg metals portfolio (walk-forward validated)
 
-`walk_forward_4leg.py` runs a four-leg metals portfolio combining carry, time-series momentum, vol-gating, and cross-sectional momentum on a metals universe, with expanding-window walk-forward validation. Bundled outputs:
+![4-leg portfolio cumulative returns by leg](./charts/offtop_4leg_equity_curve_en.png)
+
+![4-leg portfolio walk-forward Sharpe by year](./charts/offtop_4leg_wf_folds_en.png)
+
+`walk_forward_4leg.py` runs a four-leg metals portfolio combining carry, time-series momentum, vol-gating, and cross-sectional momentum on a metals universe, with expanding-window walk-forward validation. The equity curve above shows each leg individually plus the equal-weight combined portfolio and a buy-and-hold reference. The walk-forward chart shows out-of-sample Sharpe in each test year, with the mean across 11 folds 2015-2025 marked. Bundled outputs:
 - `walk_forward_4leg_folds.csv` — fold boundaries
 - `walk_forward_4leg_oos_returns.csv` — out-of-sample daily returns per fold
 - `metals_4leg_cumulative.csv` — daily cumulative returns per leg and combined

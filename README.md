@@ -2,6 +2,8 @@
 
 *Submission date: 19 May 2026*
 
+**Public repository (browsable, markdown + scripts + raw data):** github.com/romandrianov-pixel/drw-submission-palladium-2026-05
+
 ## Preamble
 
 My background spans multiple commodity asset classes and proprietary volatility strategies. I currently work on the carbon desk at SEFE (Securing Energy For Europe), with prior experience on the natural gas desk. Before SEFE, I worked as an analyst and trader of volatility — primarily VIX and equity options — for private clients and a family office.
